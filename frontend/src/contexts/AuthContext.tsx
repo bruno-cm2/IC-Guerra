@@ -1,5 +1,5 @@
 import { createContext, useEffect, useState, type ReactNode } from "react";
-import type { LoginSchema } from "../types";
+import type { LoginSchema, UsuarioSchema } from "../types";
 import { getToken } from "../services/auth";
 import { api } from "../services/api";
 

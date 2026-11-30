@@ -165,8 +165,8 @@ export interface components {
         };
         /** LoginSchema */
         LoginSchema: {
-            /** Email */
-            email: string;
+            /** Login */
+            login: string;
             /** Senha */
             senha: string;
         };

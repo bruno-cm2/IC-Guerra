@@ -3,7 +3,7 @@
     "**/__pycache__": true,
     ".mypy_cache":true,
     "venv":true,
-    "*/node_modules":true,
+    // "*/node_modules":true,
     // "**/alembic.ini": true,
     "**/requirements.txt":true,
     "**/requirements_dev.txt":true,
@@ -16,7 +16,8 @@
   "python.terminal.useEnvFile": true,
   "python.analysis.typeCheckingMode": "standard",
   "python.analysis.extraPaths": ["${workspaceFolder}/backend"],
-  "mypy-type-checker.reportingScope": "workspace",
-  "mypy-type-checker.cwd": "${workspaceFolder}/backend",
-  "mypy-type-checker.args": ["--config-file=${workspaceFolder}/backend/pyproject.toml"]
+  "css.styleSheets": [
+    "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css",
+    "frontend/src/**/*.css"
+  ]
 }
