@@ -1,9 +1,12 @@
-.sidebar {
-  color: white;
+.sidebar,
+.sidebar .nav {
+  background-color: var(--secondary-body-bg);
+  color: var(--text);
   --bs-nav-link-color: white;
   --bs-nav-link-hover-color: #adb5bd;
-  --bs-nav-pills-link-active-bg: #6f42c1;
+  --bs-nav-pills-link-active-bg: rgba(255, 255, 255, 0.1);
   --bs-nav-pills-link-active-color: white;
+  --nav-icon-color: white;
   align-items: stretch;
 }
 
@@ -12,5 +15,9 @@
 }
 
 .sidebar .nav-link i {
-  margin-right: 0.5rem;
+  margin-right: 1rem;
+}
+
+.sidebar .nav-link.active i {
+  color: rgb(99, 117, 182)
 }

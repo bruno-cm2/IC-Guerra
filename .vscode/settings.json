@@ -19,5 +19,10 @@
   "css.styleSheets": [
     "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css",
     "frontend/src/**/*.css"
-  ]
+  ],
+  "workbench.browser.openLocalhostLinks": false,
+  "editor.codeActionsOnSave": {
+    "source.removeUnusedImports": "explicit"
+  }
+  
 }
