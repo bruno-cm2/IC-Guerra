@@ -15,15 +15,15 @@ type Props ={
 
 export const AuthContext = createContext<AuthContextType | null>(null)
 
-export const AuthProvider = ({children}: Props) =>{
-    const [user, setUser] = useState<LoginSchema | null>(null)
-    const [loading, setLoading] = useState<Boolean>(true)
+// export const AuthProvider = ({children}: Props) =>{
+//     const [user, setUser] = useState<LoginSchema | null>(null)
+//     const [loading, setLoading] = useState<Boolean>(true)
 
-    useEffect(() => {
-        const token = getToken()
-        if(token){
-            api.post("/login")
-        }
-    })
-}
+//     useEffect(() => {
+//         const token = getToken()
+//         if(token){
+//             api.post("/login")
+//         }
+//     })
+// }
 
