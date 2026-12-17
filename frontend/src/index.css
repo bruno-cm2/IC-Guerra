@@ -16,8 +16,7 @@
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  /* Sincroniza o Bootstrap com as variáveis acima.
-     Como --text, --border etc. mudam no @media dark, estas acompanham. */
+  --bs-text-color: var(--text);
   --bs-body-color: var(--text);
   --bs-emphasis-color: var(--text-h);
   --bs-border-color: var(--border);
@@ -45,6 +44,7 @@
   :root {
     --text: #f3f4f6;
     --text-h: #f3f4f6;
+    --bs-body-color-rgb: var(--text);
     --bs-body-bg: #0F172A;
     --secondary-body-bg: #1E293B; 
     --border: #2e303a;
@@ -78,6 +78,17 @@
    então precisam ser sobrescritas ali, e não no :root */
 .card {
   --bs-card-bg: var(--secondary-body-bg);
+}
+
+.status-dot {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  --bg-color: #34d399;
+  background-color: var(--bg-color);
+  /* box-shadow: var(--bg-color) */
 }
 
 #root {

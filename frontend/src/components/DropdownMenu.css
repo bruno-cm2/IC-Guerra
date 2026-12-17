@@ -1,0 +1,11 @@
+.dropdown-menu.dropdown-menu-sm {
+  --bs-dropdown-font-size: 0.875rem;
+  --bs-dropdown-item-padding-x: 0.75rem;
+  --bs-dropdown-item-padding-y: 0.2rem;
+}
+
+.dropdown-menu.dropdown-menu-lg {
+  --bs-dropdown-font-size: 1.125rem;
+  --bs-dropdown-item-padding-x: 1.25rem;
+  --bs-dropdown-item-padding-y: 0.375rem;
+}

@@ -1,4 +1,6 @@
-import { Container, Button, Card } from "react-bootstrap";
+import { Container, Button } from "react-bootstrap";
+import { Card } from "../components/Card";
+import { TeamsTable } from "../components/TeamsTable";
 
 export const Overview = () => {
     return (
@@ -9,13 +11,26 @@ export const Overview = () => {
                 <Button variant="primary" size="sm">Simular Rodada 1</Button>
                 <Button variant="outline-danger" size="sm"><i className="bi bi-trash me-2"></i>Resetar dados</Button>
             </Container>
+            <Container fluid className="p-2 gap-3 d-flex">
+                <Card
+                    label="Status da Sessão"
+                    value={
+                        <span className="d-flex align-items-center gap-2">
+                            <span className="status-dot" aria-hidden="true"></span>
+                            Aberta
+                        </span>
+                    }
+                />
+                <Card label="Rodada atual" value="1 de 8" />
+                <Card label="Tipo de demanda" value="Sazonal" />
+                <Card label="Equipes prontas" value="2 de 3" />
+            </Container>
             <Container fluid className="p-2">
-                <Card className="p-2">
-                    <Card.Title className="fw-semibold">Rodada Atual</Card.Title>
-                    <Card.Text>
-                        <span className="fw-semibold">Rodada 1</span> - 10/06/2024 14:30
-                    </Card.Text>
-                </Card>
+                <TeamsTable teams={[
+                    { nome: "Equipe 1", membros: ["Alice", "Bob"], plano: true, envio: new Date() },
+                    { nome: "Equipe 2", membros: ["Charlie", "David"], plano: false, envio: null },
+                    { nome: "Equipe 3", membros: ["Eve", "Frank"], plano: true, envio: new Date() },
+                ]} />
             </Container>
         </>
     )

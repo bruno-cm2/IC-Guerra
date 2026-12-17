@@ -5,13 +5,14 @@ import { loginAPI } from "../services/auth";
 import axios from "axios";
 
 type Props = {
-    header: string
+    header?: string
     label?: string
+    submitLabel?: string
     onSuccess?: () => void
     className?: string
 }
 
-export const LoginContainer = ({header, label = "Usuário", onSuccess}: Props) => {
+export const LoginContainer = ({header, label = "Usuário", submitLabel = "Entrar", onSuccess, className}: Props) => {
 
     const [error, setError] = useState<string>()
 
@@ -35,10 +36,10 @@ export const LoginContainer = ({header, label = "Usuário", onSuccess}: Props) =
     }
     
     return(
-        <Form className="d-flex flex-column border rounded-4 shadow p-5 pt-4 gap-4 col-4"
+        <Form className={`login-form ${className ?? ""}`}
         onSubmit={handleSubmit}>
 
-            <h2 className="text-dark m-0">{header}</h2>
+            {header && <h2 className="text-center m-0">{header}</h2>}
 
             <FloatingLabel label={label}>
                 <FormControl name="login" placeholder={label} required />
@@ -49,7 +50,7 @@ export const LoginContainer = ({header, label = "Usuário", onSuccess}: Props) =
             </FloatingLabel>
 
             {error && <Form.Text className="text-danger text-center">{error}</Form.Text>}
-            <Button variant="primary" type="submit">Entrar</Button>
+            <Button variant="primary" type="submit">{submitLabel}</Button>
             
         </Form>
     )

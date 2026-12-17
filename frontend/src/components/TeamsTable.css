@@ -1,0 +1,21 @@
+.table.teams-table {
+  font-size: 18px;
+  --bs-table-bg: transparent;
+  --bs-table-border-color: rgba(148, 163, 184, 0.28);
+  --bs-success-rgb: 52, 211, 153;
+}
+
+.table.teams-table > :not(caption) > * > * {
+  padding: 0.8rem 1rem;
+}
+
+.teams-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.teams-table thead th {
+  font-size: 15px;
+  font-style: normal; 
+  font-weight: 400;
+  opacity: 0.50;
+}

@@ -1,7 +1,7 @@
 {
   "files.exclude": {
     "**/__pycache__": true,
-    ".mypy_cache":true,
+    "**/.mypy_cache":true,
     "venv":true,
     // "*/node_modules":true,
     // "**/alembic.ini": true,
